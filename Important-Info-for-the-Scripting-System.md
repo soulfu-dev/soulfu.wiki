@@ -1,5 +1,3 @@
-by dunlar
-
 # First things first
 
 Some people are having trouble with my script language. So here's a thread to ease those troubles... I won't promise anything, but there are a few things I'd like to say.
