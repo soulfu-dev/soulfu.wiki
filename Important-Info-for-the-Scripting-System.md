@@ -1,6 +1,6 @@
-# Important Info for the Scripting System
+by dunlar
 
-## First things first
+# First things first
 
 Some people are having trouble with my script language. So here's a thread to ease those troubles... I won't promise anything, but there are a few things I'd like to say.
 
@@ -13,7 +13,7 @@ Some people are having trouble with my script language. So here's a thread to ea
 
 There's more, but that's enough for now. Some of the important scripts are GENERIC, STANDARD, ITEMREG, and MAPGEN.
 
-## Basics
+# Basics
 
 CTRL-K to Kut. Several lines.  
 CTRL-C to Copy. Single line only.  
@@ -49,7 +49,7 @@ if(target)
 
 Also, this is probably important... Always Export, then Recompile, then Save...
 
-## How to enable cheats
+# How to enable cheats
 
 There is the source code (the .C files), and then there are the ingame script files (the .SRC files). Start up SoulFu DEVTOOL. Hold down the C key at the main menu. Go to the hidden tools menu. Use the text editor. Type in WMESSAGE.SRC. Change the first line to read...
 
