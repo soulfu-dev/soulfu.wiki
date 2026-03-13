@@ -1,4 +1,4 @@
-# config.dat Format
+# CONFIG.DAT Format
 
 *Notes by Aaron Bishop (Dunlar)*
 
